@@ -1,0 +1,3 @@
+SESSION_SECRET=changez-moi-longue-chaine-aleatoire
+ADMIN_TEL=600000000
+ADMIN_MDP=choisissez-un-mot-de-passe

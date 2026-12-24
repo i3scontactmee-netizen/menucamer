@@ -1,0 +1,8 @@
+{
+  "name": "menucamer",
+  "main": "src/index.js",
+  "compatibility_date": "2026-09-01",
+  "compatibility_flags": ["nodejs_compat"],
+  "assets": { "directory": "./public" },
+  "d1_databases": [{ "binding": "DB", "database_name": "menucamer", "database_id": "REMPLACER_PAR_VOTRE_ID" }]
+}

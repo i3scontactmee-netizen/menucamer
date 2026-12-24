@@ -1,0 +1,1 @@
+{"name":"menucamer","private":true,"type":"module","scripts":{"dev":"wrangler dev","db:local":"wrangler d1 execute menucamer --local --file=schema.sql","db:prod":"wrangler d1 execute menucamer --remote --file=schema.sql","deploy":"wrangler deploy"},"dependencies":{"express":"5.1.0","cookie-session":"2.1.0"},"devDependencies":{"wrangler":"^4.44.0"}}
